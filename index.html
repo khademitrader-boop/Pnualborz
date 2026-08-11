@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>تقویم من</title>
-<meta name="theme-color" content="#10142A">
+<meta name="theme-color" content="#FBF6EB">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
@@ -13,21 +13,21 @@
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg-deep:#0F1327;
-    --bg-panel:#181D3A;
-    --bg-panel-2:#212852;
-    --line:#2C3566;
-    --turquoise:#26B8AC;
-    --turquoise-soft:#3ED4C6;
-    --gold:#D8AE49;
+    --bg-deep:#FBF6EB;
+    --bg-panel:#FFFFFF;
+    --bg-panel-2:#F3ECD9;
+    --line:#E6DCC2;
+    --turquoise:#1C9C90;
+    --turquoise-soft:#159E92;
+    --gold:#BD8C1F;
     --gold-dim:#8A7532;
-    --rose:#D25C82;
-    --violet:#8E76D6;
-    --periwinkle:#6C7BD4;
-    --ivory:#F4EFE1;
-    --muted:#8A90BE;
-    --muted-2:#565C8E;
-    --danger:#D2586A;
+    --rose:#BF4870;
+    --violet:#7358C2;
+    --periwinkle:#4E5FC4;
+    --ivory:#2B2620;
+    --muted:#8D8267;
+    --muted-2:#B3A98C;
+    --danger:#C23B52;
   }
   *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
   html,body{margin:0; padding:0;}
@@ -44,8 +44,8 @@
   .wrap{max-width:520px; margin:0 auto; padding:18px 16px 0;}
 
   /* ---- Girih pattern (signature motif) ---- */
-  .girih-bg{position:fixed; inset:0; z-index:0; opacity:.05; pointer-events:none;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23F4EFE1' stroke-width='1'%3E%3Cpath d='M42 2 L62 22 L42 42 L22 22 Z'/%3E%3Cpath d='M42 42 L62 62 L42 82 L22 62 Z'/%3E%3Cpath d='M2 22 L22 22 L22 42 L2 42 Z'/%3E%3Cpath d='M62 22 L82 22 L82 42 L62 42 Z'/%3E%3Ccircle cx='42' cy='42' r='6'/%3E%3C/g%3E%3C/svg%3E");
+  .girih-bg{position:fixed; inset:0; z-index:0; opacity:.06; pointer-events:none;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%232B2620' stroke-width='1'%3E%3Cpath d='M42 2 L62 22 L42 42 L22 22 Z'/%3E%3Cpath d='M42 42 L62 62 L42 82 L22 62 Z'/%3E%3Cpath d='M2 22 L22 22 L22 42 L2 42 Z'/%3E%3Cpath d='M62 22 L82 22 L82 42 L62 42 Z'/%3E%3Ccircle cx='42' cy='42' r='6'/%3E%3C/g%3E%3C/svg%3E");
     background-size:84px 84px;
   }
   .content{position:relative; z-index:1;}
@@ -143,7 +143,7 @@
   .fab:active{transform:translateX(-50%) scale(.96);}
 
   /* ---- Sheets / modals ---- */
-  .overlay{position:fixed; inset:0; background:rgba(6,8,18,.6); backdrop-filter:blur(2px); z-index:30; display:none; align-items:flex-end; justify-content:center;}
+  .overlay{position:fixed; inset:0; background:rgba(43,38,32,.35); backdrop-filter:blur(2px); z-index:30; display:none; align-items:flex-end; justify-content:center;}
   .overlay.show{display:flex;}
   .sheet{width:100%; max-width:520px; background:var(--bg-panel); border-radius:24px 24px 0 0; padding:18px 18px 26px; max-height:86vh; overflow-y:auto; border-top:1px solid var(--line); animation:up .22s ease;}
   @keyframes up{from{transform:translateY(24px); opacity:0;} to{transform:translateY(0); opacity:1;}}
@@ -175,7 +175,7 @@
   .switch-row span{font-size:13.5px;}
   .switch{width:42px; height:24px; background:var(--line); border-radius:14px; position:relative; cursor:pointer; flex:none;}
   .switch.on{background:var(--turquoise);}
-  .switch i{position:absolute; top:3px; right:3px; width:18px; height:18px; background:#fff; border-radius:50%; transition:.15s;}
+  .switch i{position:absolute; top:3px; right:3px; width:18px; height:18px; background:#fff; border-radius:50%; transition:.15s; box-shadow:0 1px 3px rgba(0,0,0,.25);}
   .switch.on i{right:21px;}
   .save-btn{width:100%; background:linear-gradient(155deg, var(--turquoise) 0%, #178077 100%); color:#08211E; border:none; border-radius:14px; padding:13px; font-family:'Vazirmatn'; font-weight:700; font-size:14.5px; cursor:pointer; margin-top:4px;}
   .del-btn{width:100%; background:none; border:1px solid var(--danger); color:var(--danger); border-radius:14px; padding:11px; font-size:13px; margin-top:8px; cursor:pointer;}
@@ -417,11 +417,17 @@ const SOLAR_EVENTS = [
   {m:7,d:20,t:'بزرگداشت حافظ',type:'occasion'},
   {m:8,d:13,t:'روز دانش‌آموز',type:'occasion'},
   {m:9,d:16,t:'روز دانشجو',type:'occasion'},
+  {m:9,d:30,t:'شب یلدا',type:'occasion'},
   {m:11,d:22,t:'پیروزی انقلاب اسلامی',type:'holiday'},
   {m:12,d:29,t:'ملی‌شدن صنعت نفت ایران',type:'holiday'},
 ];
 
 /* ================= Lunar Hijri holidays & occasions ================= */
+/* Computed by arithmetic (tabular) Hijri conversion — used as a fallback
+   for years that don't have a verified override below. This tabular
+   calendar can drift 1-2 days from Iran's officially announced calendar
+   (which is based on moon sighting), so real dates should be preferred
+   whenever available — see JALALI_LUNAR_OVERRIDES. */
 const HIJRI_EVENTS = [
   {m:1,d:9,t:'تاسوعای حسینی',type:'holiday'},
   {m:1,d:10,t:'عاشورای حسینی',type:'holiday'},
@@ -430,9 +436,9 @@ const HIJRI_EVENTS = [
   {m:2,d:30,t:'شهادت امام رضا (ع)',type:'holiday'},
   {m:3,d:8,t:'شهادت امام حسن عسکری (ع)',type:'holiday'},
   {m:3,d:17,t:'میلاد پیامبر اکرم (ص) و امام جعفر صادق (ع)',type:'holiday'},
-  {m:6,d:3,t:'شهادت حضرت فاطمه زهرا (س)',type:'holiday'},
-  {m:6,d:20,t:'ولادت حضرت فاطمه زهرا (س)؛ روز مادر',type:'holiday'},
-  {m:7,d:13,t:'ولادت امام علی (ع)؛ روز پدر',type:'holiday'},
+  {m:6,d:3,t:'شهادت حضرت فاطمه زهرا (س)',type:'occasion'},
+  {m:6,d:20,t:'ولادت حضرت فاطمه زهرا (س)؛ روز مادر',type:'occasion'},
+  {m:7,d:13,t:'ولادت امام علی (ع)؛ روز پدر',type:'occasion'},
   {m:7,d:27,t:'مبعث رسول اکرم (ص)',type:'holiday'},
   {m:8,d:15,t:'ولادت امام زمان (عج)',type:'holiday'},
   {m:9,d:21,t:'شهادت امام علی (ع)',type:'holiday'},
@@ -443,26 +449,58 @@ const HIJRI_EVENTS = [
   {m:12,d:18,t:'عید سعید غدیر خم',type:'holiday'},
 ];
 
+/* Verified official Jalali dates for lunar occasions, per the Iranian
+   official calendar, for years where we have confirmed data. Takes
+   priority over the tabular HIJRI_EVENTS estimate above. */
+const JALALI_LUNAR_OVERRIDES = {
+  1405: [
+    {jm:1,  jd:1,  t:'عید سعید فطر',                                    type:'holiday'},
+    {jm:1,  jd:2,  t:'تعطیل عید فطر',                                    type:'holiday'},
+    {jm:1,  jd:25, t:'شهادت امام جعفر صادق (ع)',                        type:'holiday'},
+    {jm:3,  jd:6,  t:'عید سعید قربان',                                   type:'holiday'},
+    {jm:3,  jd:14, t:'عید سعید غدیر خم',                                 type:'holiday'},
+    {jm:4,  jd:4,  t:'تاسوعای حسینی',                                    type:'holiday'},
+    {jm:4,  jd:5,  t:'عاشورای حسینی',                                    type:'holiday'},
+    {jm:5,  jd:13, t:'اربعین حسینی',                                     type:'holiday'},
+    {jm:5,  jd:21, t:'رحلت رسول اکرم (ص) و شهادت امام حسن مجتبی (ع)',    type:'holiday'},
+    {jm:5,  jd:22, t:'شهادت امام رضا (ع)',                               type:'holiday'},
+    {jm:5,  jd:30, t:'شهادت امام حسن عسکری (ع)',                        type:'holiday'},
+    {jm:6,  jd:8,  t:'میلاد پیامبر اکرم (ص) و امام جعفر صادق (ع)',       type:'holiday'},
+    {jm:8,  jd:22, t:'شهادت حضرت فاطمه زهرا (س)',                       type:'occasion'},
+    {jm:9,  jd:9,  t:'ولادت حضرت فاطمه زهرا (س)؛ روز مادر',              type:'occasion'},
+    {jm:10, jd:2,  t:'ولادت امام علی (ع)؛ روز پدر',                      type:'occasion'},
+    {jm:10, jd:16, t:'مبعث رسول اکرم (ص)',                               type:'holiday'},
+    {jm:11, jd:4,  t:'ولادت امام زمان (عج)',                             type:'holiday'},
+    {jm:12, jd:9,  t:'شهادت امام علی (ع)',                               type:'holiday'},
+    {jm:12, jd:19, t:'عید سعید فطر',                                     type:'holiday'},
+    {jm:12, jd:20, t:'تعطیل عید فطر',                                    type:'holiday'},
+  ],
+};
+
 function getYearEvents(jy){
   const cacheKey = 'ev'+jy;
   if(getYearEvents._cache && getYearEvents._cache[cacheKey]) return getYearEvents._cache[cacheKey];
   if(!getYearEvents._cache) getYearEvents._cache={};
   const list = [];
   SOLAR_EVENTS.forEach(e=>list.push({jy, jm:e.m, jd:e.d, t:e.t, type:e.type}));
-  const yStartJDN = j2d(jy,1,1);
-  const yEndJDN = j2d(jy,12,jMonthLength(jy,12));
-  const [gyStart] = d2g(yStartJDN);
-  const hyEstStart = Math.floor((gyStart - 622) * 1.030684) - 1;
-  HIJRI_EVENTS.forEach(he=>{
-    for(let hy=hyEstStart; hy<=hyEstStart+3; hy++){
-      const jd = hijriToJD(hy, he.m, he.d);
-      if(jd>=yStartJDN && jd<=yEndJDN){
-        const [gy,gm,gd] = jdToGreg(jd);
-        const [jjy,jjm,jjd] = d2j(g2d(gy,gm,gd));
-        list.push({jy:jjy, jm:jjm, jd:jjd, t:he.t, type:he.type});
+  if(JALALI_LUNAR_OVERRIDES[jy]){
+    JALALI_LUNAR_OVERRIDES[jy].forEach(e=>list.push({jy, jm:e.jm, jd:e.jd, t:e.t, type:e.type}));
+  } else {
+    const yStartJDN = j2d(jy,1,1);
+    const yEndJDN = j2d(jy,12,jMonthLength(jy,12));
+    const [gyStart] = d2g(yStartJDN);
+    const hyEstStart = Math.floor((gyStart - 622) * 1.030684) - 2;
+    HIJRI_EVENTS.forEach(he=>{
+      for(let hy=hyEstStart; hy<=hyEstStart+4; hy++){
+        const jd = hijriToJD(hy, he.m, he.d);
+        if(jd>=yStartJDN && jd<=yEndJDN){
+          const [gy,gm,gd] = jdToGreg(jd);
+          const [jjy,jjm,jjd] = d2j(g2d(gy,gm,gd));
+          list.push({jy:jjy, jm:jjm, jd:jjd, t:he.t, type:he.type});
+        }
       }
-    }
-  });
+    });
+  }
   getYearEvents._cache[cacheKey]=list;
   return list;
 }
@@ -752,10 +790,36 @@ document.getElementById('reminderTime').addEventListener('change', function(){
 });
 document.getElementById('testNotif').addEventListener('click', ()=> fireTodayNotification(true));
 
+let swRegistration = null;
+
+async function showAppNotification(title, opts){
+  // On most mobile browsers (esp. Android Chrome) the `new Notification()`
+  // constructor throws — notifications must be shown via an active
+  // service worker registration instead. We try that first and only
+  // fall back to the plain constructor (which works fine on desktop).
+  if(swRegistration && swRegistration.showNotification){
+    await swRegistration.showNotification(title, opts);
+    return;
+  }
+  if('serviceWorker' in navigator){
+    try{
+      const reg = await navigator.serviceWorker.ready;
+      if(reg && reg.showNotification){ await reg.showNotification(title, opts); return; }
+    }catch(e){}
+  }
+  new Notification(title, opts);
+}
+
 function fireTodayNotification(force){
   const s = loadSettings();
-  if(!('Notification' in window)) return;
-  if(Notification.permission!=='granted') return;
+  if(!('Notification' in window)){
+    if(force) showToast('مرورگر شما از اعلان پشتیبانی نمی‌کند');
+    return;
+  }
+  if(Notification.permission!=='granted'){
+    if(force) showToast('ابتدا اجازهٔ اعلان را از بخش تنظیمات فعال کنید');
+    return;
+  }
   const todayStr = `${TJY}-${TJM}-${TJD}`;
   if(!force){
     if(!s.notif) return;
@@ -768,12 +832,14 @@ function fireTodayNotification(force){
   const pevs = personalEventsOn(TJY,TJM,TJD);
   const names = [...evs.map(e=>e.t), ...pevs.map(e=>e.title)];
   const body = names.length ? names.join('، ') : 'مناسبت خاصی برای امروز ثبت نشده';
-  try{
-    new Notification(`📅 ${toFa(TJD)} ${JMONTHS[TJM-1]} ${toFa(TJY)} — ${WEEKDAYS[jWeekday(TJY,TJM,TJD)]}`, {
-      body, icon:'icon.svg'
-    });
+  showAppNotification(`📅 ${toFa(TJD)} ${JMONTHS[TJM-1]} ${toFa(TJY)} — ${WEEKDAYS[jWeekday(TJY,TJM,TJD)]}`, {
+    body, icon:'icon.svg', tag:'today-calendar'
+  }).then(()=>{
     s.lastNotified = todayStr; saveSettings(s);
-  }catch(e){}
+    if(force) showToast('اعلان نمایش داده شد');
+  }).catch(err=>{
+    if(force) showToast('نمایش اعلان ناموفق بود: ' + (err && err.message ? err.message : err));
+  });
 }
 setInterval(()=>fireTodayNotification(false), 60000);
 window.addEventListener('load', ()=> setTimeout(()=>fireTodayNotification(false), 1200));
@@ -790,7 +856,7 @@ function renderAll(){ renderHero(); renderMonth(); }
 renderAll();
 
 if('serviceWorker' in navigator && location.protocol.startsWith('http')){
-  navigator.serviceWorker.register('sw.js').catch(()=>{});
+  navigator.serviceWorker.register('sw.js').then(reg=>{ swRegistration = reg; }).catch(()=>{});
 }
 </script>
 </body>
